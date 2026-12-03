@@ -1,0 +1,8 @@
+models/
+build/
+*.gguf
+*.exe
+*.o
+*.obj
+.vscode/
+.DS_Store
